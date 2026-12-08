@@ -2,38 +2,93 @@
 
 **For adults only (18+).**
 
-A party game for your own computer. It asks odd little questions, hides what they are for, and saves your answers as a spreadsheet. Give that spreadsheet to an AI chat (Claude, ChatGPT, ...) and it writes an image prompt from your answers.
+A party game for your own computer. It asks odd little questions and hides what they are for. *Pick a fruit. Where does the strawberry go on the cake? Pineapple on pizza?* Every answer secretly decides something about a picture: the hair, the outfit, the place, the mood. At the end the game saves your answers as a spreadsheet. Give that to an AI chat (Claude, ChatGPT, Gemini, ...) and it writes one image prompt from everything you picked. Paste the prompt into the picture maker you like, and see what you made without knowing it.
 
 Every character the game describes is an adult. That is built in and cannot be switched off.
 
+![The home screen of Prompt Roulette](screenshots/home.png)
+
 ## Download
 
-Open the **[newest release](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest)** and take the file for your computer:
+Version 1.0. These links always fetch the newest version:
 
-| Your computer | File name ends with |
+| Your computer | Download |
 | --- | --- |
-| Windows 10 or 11 | `win64-sfw.zip` |
-| Mac with an Apple chip (M1 or newer) | `mac-apple-silicon-sfw.tar.gz` |
-| Mac with an Intel chip | `mac-intel-sfw.tar.gz` |
+| Windows 10 or 11 | **[PromptRoulette-win64-sfw.zip](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-win64-sfw.zip)** |
+| Mac with an Apple chip (M1 or newer) | **[PromptRoulette-mac-apple-silicon-sfw.tar.gz](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-mac-apple-silicon-sfw.tar.gz)** |
+| Mac with an Intel chip | **[PromptRoulette-mac-intel-sfw.tar.gz](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-mac-intel-sfw.tar.gz)** |
 
-Not sure which Mac you have? Apple menu > About This Mac.
+Not sure which Mac you have? Apple menu > About This Mac: "Chip: Apple M..." or "Processor: Intel".
+
+Every version and what changed in it: **[Releases](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases)**.
+
+## How a game goes
+
+1. Press **New game**. Pick how many questions you want. Everything else can stay as it is.
+2. Answer the questions. They look random. You are not told what they decide. That is the game.
+3. Can't decide? The fate button picks for you. A question you really don't like can be skipped a few times per game.
+4. At the end, **Reveal** shows what each answer really meant, one card at a time. Or keep it a secret and let the picture surprise you.
+5. **Download spreadsheet** (or **Copy for AI**) and hand it to an AI chat. You don't have to write anything: the file itself tells the AI what to do. It answers with one ready-made image prompt.
+
+The game does not make pictures and has no AI inside. You bring your own AI chat and your own picture maker.
+
+| A question | The end of a game | The reveal |
+| --- | --- | --- |
+| ![A question: which of these animals would you ask for advice?](screenshots/question.png) | ![The finish screen with the download, copy and reveal buttons](screenshots/finish.png) | ![The reveal: each card shows what an answer really decided](screenshots/reveal.png) |
+
+## What's in it
+
+- **Almost 1,000 disguised questions** in 16 kinds: sliders, emoji grids, rankings, "pick a spot" boards, wheels, dice, cards, a keypad, yes/no, pick one, pick many, type your own answer and more.
+- **Two levels:** SFW (everyday looks, nothing racy) and Suggestive (the flirty side: swimwear, low necklines, teasing looks, and never more than that).
+- **Themes** such as fantasy, sci-fi, pirate, noir or gothic horror, each with its own roles, places and outfits. Pick one, or let the questions decide.
+- **Pass-and-play:** add two or more names and take turns, one question each.
+- **Plain mode:** asks the real thing instead ("What color is the hair?") for when you want to build exactly what you have in mind.
+- **Your switches:** turn whole subjects off (pets, tattoos, weapons, magic and many more), or single themes and art styles. Ask for close-ups only or full body only.
+- **Seeds and history:** every game has a seed such as `pink-otter-4821` to replay the same questions, and every game you played can be opened again.
+- **Decoys:** some questions decide nothing at all. You will not know which.
+- **Looks:** 14 color themes from Candy to Terminal, plus holiday looks.
+- **Two mascots**, Kiira and Lav, who keep you company and give nothing away.
+- **Your own questions:** the whole question bank is plain text files you can add to. `content/README.md` in the download explains how.
 
 ## Start
 
-**Windows:** unzip the folder anywhere you like, then double-click `PromptRoulette.exe`. A small black window opens, and then your web browser opens the game. Windows may say "Windows protected your PC", because the app is not signed with a paid certificate: click "More info", then "Run anyway".
+**Windows:** unzip the folder anywhere you like (not inside the zip), then double-click `PromptRoulette.exe`. A small black window opens, and then your web browser opens the game. The black window is the app: leave it open while you play.
 
-**Mac:** double-click the downloaded file, move the `PromptRoulette` folder out of Downloads, and double-click `PromptRoulette` inside it. macOS stops it the first time; the `README.txt` in the folder shows how to allow it. The Mac version is new and only lightly tested.
+**Mac:** double-click the downloaded file, move the `PromptRoulette` folder out of Downloads, and double-click `PromptRoulette` inside it. macOS stops it the first time; the `README.txt` in the folder shows the two ways to allow it. The Mac version is new and has been tried less than the Windows one.
 
 Every download has a `README.txt` with more: how to quit, where your games are saved, and how to update.
 
+## If your computer warns you
+
+The app is home-made and not signed with a paid certificate, so Windows and macOS do not recognise it.
+
+- **"Windows protected your PC":** click "More info", then "Run anyway".
+- **Antivirus removed `PromptRoulette.exe`:** it is a false alarm that small home-made programs often get. Restore the file and add an exception for the folder.
+- **A firewall question:** you can say no. The game only talks to your own computer.
+- **macOS says it cannot be opened, or is "damaged":** do not move it to the Trash. Follow "The first start" in the `README.txt`.
+
 ## Private by design
 
-The game runs only on your computer. No accounts, no tracking, and your games and answers never leave it. It goes online for one thing only: looking for a new version, when you click **Settings > Updates > Check for updates** (or switch on the automatic check there). It asks this page for the newest version number. Nothing about you is sent, and nothing is downloaded or installed by itself.
+The game runs only on your computer. No accounts, no tracking, and your games and answers never leave it.
+
+It goes online for one thing only: looking for a new version, when you click **Settings > Updates > Check for updates** (or switch on the automatic check there, which is off until you say so). It asks this page for the newest version number. Nothing about you is sent, and nothing is downloaded or installed by itself.
+
+The questions never ask for anything real about you: no names, numbers, addresses or birthdays.
 
 ## Updating
 
-When a new version is out, download it here and follow "How to update" in its `README.txt`. Your games stay.
+Settings > Updates tells you when a new version is out. Download it with the links above, then:
+
+1. Quit the game.
+2. Copy the new program and the new `content` folder over the old ones.
+3. Keep your `data` folder. That is where your games are.
+
+## Something wrong, or an idea?
+
+Tell Ciika, or [open an issue](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/issues) on this page. It helps to say which version you have (it is on the home screen) and whether you are on Windows or a Mac.
 
 ---
 
-Made by Ciika. This page holds the downloads only.
+Made by Ciika. The mascots Kiira and Lav belong to their creators; please don't reuse their pictures.
+
+This page holds the downloads only.

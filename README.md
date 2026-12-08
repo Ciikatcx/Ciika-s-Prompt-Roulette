@@ -1,5 +1,7 @@
 # Prompt Roulette
 
+**For adults only (18+).**
+
 A party game for your own computer. It asks odd little questions and hides what they are for. *Pick a fruit. Where does the strawberry go on the cake? Pineapple on pizza?* Every answer secretly decides something about a picture: the hair, the outfit, the place, the mood. At the end the game saves your answers as a spreadsheet. Give that to an AI chat (Claude, ChatGPT, Gemini, ...) and it writes one image prompt from everything you picked. Paste the prompt into the picture maker you like, and see what you made without knowing it.
 
 Every character the game describes is an adult. That is built in and cannot be switched off.
@@ -47,6 +49,7 @@ The game does not make pictures and has no AI inside. You bring your own AI chat
 - **Looks:** 14 color themes from Candy to Terminal, plus holiday looks.
 - **Two mascots**, Kiira and Lav, who keep you company and give nothing away.
 - **Your own questions:** the whole question bank is plain text files you can add to. `content/README.md` in the download explains how.
+- **Help when it breaks:** switch on the error log in Settings and the game writes down errors in a file on your computer. Nothing is sent; you decide whether to pass the file on.
 
 ## Start
 
@@ -69,13 +72,17 @@ The app is home-made and not signed with a paid certificate, so Windows and macO
 
 The game runs only on your computer. No accounts, no tracking, and your games and answers never leave it.
 
-It goes online for one thing only: looking for a new version, when you click **Settings > Updates > Check for updates** (or switch on the automatic check there, which is off until you say so). It asks this page for the newest version number. Nothing about you is sent, and nothing is downloaded or installed by itself.
+It goes online for one thing only: updates. It asks this page for the newest version number when you click **Settings > Updates > Check for updates** (or switch on the automatic check there, which is off until you say so), and it downloads a new version only when you press **Update now** yourself. Nothing about you is sent.
 
 The questions never ask for anything real about you: no names, numbers, addresses or birthdays.
 
 ## Updating
 
-Settings > Updates tells you when a new version is out. Download it with the links above, then:
+Settings > Updates tells you when a new version is out.
+
+**From version 1.1 on:** press **Update now** there. The game downloads the new version from this page, checks that it is the real file, puts it in place of the old one and restarts. Your games, your settings and your own questions stay. If the new version does not start, the old one is put back.
+
+**From version 1.0, or by hand:** download with the links above, then:
 
 1. Quit the game.
 2. Copy the new program and the new `content` folder over the old ones.

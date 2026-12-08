@@ -1,7 +1,5 @@
 # Prompt Roulette
 
-**For adults only (18+).**
-
 A party game for your own computer. It asks odd little questions and hides what they are for. *Pick a fruit. Where does the strawberry go on the cake? Pineapple on pizza?* Every answer secretly decides something about a picture: the hair, the outfit, the place, the mood. At the end the game saves your answers as a spreadsheet. Give that to an AI chat (Claude, ChatGPT, Gemini, ...) and it writes one image prompt from everything you picked. Paste the prompt into the picture maker you like, and see what you made without knowing it.
 
 Every character the game describes is an adult. That is built in and cannot be switched off.

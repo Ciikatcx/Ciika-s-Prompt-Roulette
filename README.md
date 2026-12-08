@@ -15,6 +15,7 @@ Version 1.0. These links always fetch the newest version:
 | Windows 10 or 11 | **[PromptRoulette-win64-sfw.zip](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-win64-sfw.zip)** |
 | Mac with an Apple chip (M1 or newer) | **[PromptRoulette-mac-apple-silicon-sfw.tar.gz](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-mac-apple-silicon-sfw.tar.gz)** |
 | Mac with an Intel chip | **[PromptRoulette-mac-intel-sfw.tar.gz](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-mac-intel-sfw.tar.gz)** |
+| Linux, a normal 64-bit PC | **[PromptRoulette-linux-x64-sfw.tar.gz](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/releases/latest/download/PromptRoulette-linux-x64-sfw.tar.gz)** |
 
 Not sure which Mac you have? Apple menu > About This Mac: "Chip: Apple M..." or "Processor: Intel".
 
@@ -55,6 +56,8 @@ The game does not make pictures and has no AI inside. You bring your own AI chat
 
 **Mac:** double-click the downloaded file, move the `PromptRoulette` folder out of Downloads, and double-click `PromptRoulette` inside it. macOS stops it the first time; the `README.txt` in the folder shows the two ways to allow it. The Mac version is new and has been tried less than the Windows one.
 
+**Linux** (new, and not yet tried on a real Linux computer): unpack the file, then start `PromptRoulette` inside the folder: in a terminal with `./PromptRoulette`, or in your file manager with right-click > "Run as a Program". A plain double-click often does nothing on Linux. It needs a normal 64-bit PC (Intel or AMD) with a common desktop Linux such as Ubuntu, Mint, Fedora, Arch or SteamOS.
+
 Every download has a `README.txt` with more: how to quit, where your games are saved, and how to update.
 
 ## If your computer warns you
@@ -88,7 +91,7 @@ Settings > Updates tells you when a new version is out.
 
 ## Something wrong, or an idea?
 
-Tell Ciika, or [open an issue](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/issues) on this page. It helps to say which version you have (it is on the home screen) and whether you are on Windows or a Mac.
+Tell Ciika, or [open an issue](https://github.com/Ciikatcx/Ciika-s-Prompt-Roulette/issues) on this page. It helps to say which version you have (it is on the home screen) and whether you are on Windows, a Mac or Linux.
 
 ---
 

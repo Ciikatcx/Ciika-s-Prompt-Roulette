@@ -39,13 +39,14 @@ The game does not make pictures and has no AI inside. You bring your own AI chat
 
 - **Over 1,000 disguised questions** in 16 kinds: sliders, emoji grids, rankings, "pick a spot" boards, wheels, dice, cards, a keypad, yes/no, pick one, pick many, type your own answer and more.
 - **Three kinds of game.** A whole image, as always. A character only (from version 1.6): who they are and what they look like, with or without an outfit, and no place, pose or camera; the AI writes a description you can put into any scene. And a picture with a character you made before (from version 1.7): the game only asks about the picture, and the same character can star in as many pictures as you like, in their own outfit or a new one.
+- **A place for your characters** (from version 1.8): the Characters screen keeps every character you finished. Rename them, give them a ★, filter them by theme, and put one into a picture with one click.
 - **Two levels:** SFW (everyday looks, nothing racy) and Suggestive (the flirty side: swimwear, low necklines, teasing looks, and never more than that).
 - **Themes** such as fantasy, sci-fi, pirate, noir or gothic horror, each with its own roles, places and outfits. Pick one, or let the questions decide.
 - **Pass-and-play:** add two or more names and take turns, one question each.
 - **Plain mode:** asks the real thing instead ("What color is the hair?") for when you want to build exactly what you have in mind.
 - **Your switches:** turn whole subjects off (pets, tattoos, weapons, magic and many more), or single themes, art styles and picture finishes. Presets set a whole list with one click ("Fantasy", "Photos", "Black and white", "Just the person"), and you can save your own. Ask for close-ups only or full body only.
 - **A tutorial:** a quick tour of every screen the first time, and a ❓ button that explains the screen you are on.
-- **Seeds and history:** every game has a seed such as `pink-otter-4821` to replay the same questions, and every game you played can be opened again.
+- **Seeds and history:** every game has a seed such as `pink-otter-4821` to replay the same questions, and every game you played can be opened again. A game you never revealed keeps its summary to itself in the lists; a switch at the top ("Blind games") lets the list show your favorites or all of them anyway, and the games stay blind.
 - **Decoys:** some questions decide nothing at all. You will not know which.
 - **Looks:** 14 color themes from Candy to Terminal, plus holiday looks.
 - **Two mascots**, Kiira and Lav, who keep you company and give nothing away.

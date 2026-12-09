@@ -23,7 +23,7 @@ Every version and what changed in it: **[Releases](https://github.com/Ciikatcx/C
 
 ## How a game goes
 
-1. Press **New game** and choose what you are making: a whole image, or a character. Pick how many questions you want. Everything else can stay as it is.
+1. Press **New game** and choose what you are making: a whole image, a character, or a picture with a character you made before. Pick how many questions you want. Everything else can stay as it is.
 2. Answer the questions. They look random. You are not told what they decide. That is the game.
 3. Can't decide? The fate button picks for you. A question you really don't like can be skipped a few times per game.
 4. At the end, **Reveal** shows what each answer really meant, one card at a time. Or keep it a secret and let the picture surprise you.
@@ -38,7 +38,7 @@ The game does not make pictures and has no AI inside. You bring your own AI chat
 ## What's in it
 
 - **Over 1,000 disguised questions** in 16 kinds: sliders, emoji grids, rankings, "pick a spot" boards, wheels, dice, cards, a keypad, yes/no, pick one, pick many, type your own answer and more.
-- **Two kinds of game:** a whole image, or (from version 1.6) a character only: who they are and what they look like, with or without an outfit, and no place, pose or camera. At the end the AI writes a description of the character that you can put into any scene.
+- **Three kinds of game.** A whole image, as always. A character only (from version 1.6): who they are and what they look like, with or without an outfit, and no place, pose or camera; the AI writes a description you can put into any scene. And a picture with a character you made before (from version 1.7): the game only asks about the picture, and the same character can star in as many pictures as you like, in their own outfit or a new one.
 - **Two levels:** SFW (everyday looks, nothing racy) and Suggestive (the flirty side: swimwear, low necklines, teasing looks, and never more than that).
 - **Themes** such as fantasy, sci-fi, pirate, noir or gothic horror, each with its own roles, places and outfits. Pick one, or let the questions decide.
 - **Pass-and-play:** add two or more names and take turns, one question each.

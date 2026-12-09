@@ -8,7 +8,7 @@ Every character the game describes is an adult. That is built in and cannot be s
 
 ## Download
 
-Version 1.0. These links always fetch the newest version:
+These links always fetch the newest version:
 
 | Your computer | Download |
 | --- | --- |
@@ -23,7 +23,7 @@ Every version and what changed in it: **[Releases](https://github.com/Ciikatcx/C
 
 ## How a game goes
 
-1. Press **New game**. Pick how many questions you want. Everything else can stay as it is.
+1. Press **New game** and choose what you are making: a whole image, or a character. Pick how many questions you want. Everything else can stay as it is.
 2. Answer the questions. They look random. You are not told what they decide. That is the game.
 3. Can't decide? The fate button picks for you. A question you really don't like can be skipped a few times per game.
 4. At the end, **Reveal** shows what each answer really meant, one card at a time. Or keep it a secret and let the picture surprise you.
@@ -37,12 +37,14 @@ The game does not make pictures and has no AI inside. You bring your own AI chat
 
 ## What's in it
 
-- **Almost 1,000 disguised questions** in 16 kinds: sliders, emoji grids, rankings, "pick a spot" boards, wheels, dice, cards, a keypad, yes/no, pick one, pick many, type your own answer and more.
+- **Over 1,000 disguised questions** in 16 kinds: sliders, emoji grids, rankings, "pick a spot" boards, wheels, dice, cards, a keypad, yes/no, pick one, pick many, type your own answer and more.
+- **Two kinds of game:** a whole image, or (from version 1.6) a character only: who they are and what they look like, with or without an outfit, and no place, pose or camera. At the end the AI writes a description of the character that you can put into any scene.
 - **Two levels:** SFW (everyday looks, nothing racy) and Suggestive (the flirty side: swimwear, low necklines, teasing looks, and never more than that).
 - **Themes** such as fantasy, sci-fi, pirate, noir or gothic horror, each with its own roles, places and outfits. Pick one, or let the questions decide.
 - **Pass-and-play:** add two or more names and take turns, one question each.
 - **Plain mode:** asks the real thing instead ("What color is the hair?") for when you want to build exactly what you have in mind.
-- **Your switches:** turn whole subjects off (pets, tattoos, weapons, magic and many more), or single themes and art styles. Ask for close-ups only or full body only.
+- **Your switches:** turn whole subjects off (pets, tattoos, weapons, magic and many more), or single themes, art styles and picture finishes. Presets set a whole list with one click ("Fantasy", "Photos", "Black and white", "Just the person"), and you can save your own. Ask for close-ups only or full body only.
+- **A tutorial:** a quick tour of every screen the first time, and a ❓ button that explains the screen you are on.
 - **Seeds and history:** every game has a seed such as `pink-otter-4821` to replay the same questions, and every game you played can be opened again.
 - **Decoys:** some questions decide nothing at all. You will not know which.
 - **Looks:** 14 color themes from Candy to Terminal, plus holiday looks.

@@ -83,6 +83,8 @@ Settings > Updates tells you when a new version is out.
 
 **From version 1.1 on:** press **Update now** there. The game downloads the new version from this page, checks that it is the real file, puts it in place of the old one and restarts. Your games, your settings and your own questions stay. From version 1.2 on there is also **Install from a file**, for a download you fetched yourself: the game finds it in your Downloads folder, checks it and installs it the same way. If the new version does not start, the old one is put back.
 
+**From version 1.4 on** the game keeps the version it replaced, so you can change your mind: **Settings > Updates > Go back to version ...** puts it back and restarts. Your games, your settings and your own questions stay.
+
 **From version 1.0, or by hand:** download with the links above, then:
 
 1. Quit the game.
